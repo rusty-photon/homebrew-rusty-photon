@@ -2,10 +2,10 @@
 class RustyPhotonSessionRunnerNightly < Formula
   desc "Generic imaging-workflow orchestrator: executes declarative JSON workflow documents against rp's tool catalog"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202611271454.gabc91e9"
+  version "0.1.0+nightly.202611281404.g3e1700e"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-session-runner-0.1.0+nightly.202611271454.gabc91e9-aarch64-apple-darwin.tar.gz"
-  sha256 "00d9565c80602c742c76481dfe9804875098583fb04defdf246d3f7396d713e0"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-session-runner-0.1.0+nightly.202611281404.g3e1700e-aarch64-apple-darwin.tar.gz"
+  sha256 "a9d2f0fcbc14e5b7f96d93a2e562b0f9a880206f4d161afc8d09fab5093d32d7"
 
   depends_on :macos
   depends_on arch: :arm64

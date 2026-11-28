@@ -2,10 +2,10 @@
 class RustyPhotonUiHtmxNightly < Formula
   desc "Server-rendered web UI (BFF) for rusty-photon — HTMX expression"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202611271454.gabc91e9"
+  version "0.1.0+nightly.202611281404.g3e1700e"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-ui-htmx-0.1.0+nightly.202611271454.gabc91e9-aarch64-apple-darwin.tar.gz"
-  sha256 "82b196360800a40f5c9084eb4feac693487e0344beca24f760237a602252632e"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-ui-htmx-0.1.0+nightly.202611281404.g3e1700e-aarch64-apple-darwin.tar.gz"
+  sha256 "90b3c672a60ad8da920e4b0596d4229fd7e0147e59344fbcbe7ec6aa091a0962"
 
   depends_on :macos
   depends_on arch: :arm64
