@@ -2,10 +2,10 @@
 class RustyPhotonFocusModelNightly < Formula
   desc "Focus tool provider - sizes, predicts and runs V-curve focus sweeps per optical train through rp, remembering offsets, temperature and every run in a redb store"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202611281404.g3e1700e"
+  version "0.1.0+nightly.202611290322.g44a3aad"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-focus-model-0.1.0+nightly.202611281404.g3e1700e-aarch64-apple-darwin.tar.gz"
-  sha256 "bdbe2a669d1357940903ebe1e6286712bcb2cd10e9dd4940d73046822979d38d"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-focus-model-0.1.0+nightly.202611290322.g44a3aad-aarch64-apple-darwin.tar.gz"
+  sha256 "5372b1bbeb3174d97ede8e04f134a2754bb6216e00ab8d08375716af660db635"
 
   depends_on :macos
   depends_on arch: :arm64

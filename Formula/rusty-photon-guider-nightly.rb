@@ -2,10 +2,10 @@
 class RustyPhotonGuiderNightly < Formula
   desc "The guider: keeps a mount on its target from the frames of an Alpaca Camera, with PulseGuide on an Alpaca Telescope, commanded by rp over HTTP"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202611281404.g3e1700e"
+  version "0.1.0+nightly.202611290322.g44a3aad"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-guider-0.1.0+nightly.202611281404.g3e1700e-aarch64-apple-darwin.tar.gz"
-  sha256 "dcff38f05a9db3401f1a4631fd518e2a8a1f390061cecd7f17cf24dd8f6f73d9"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-guider-0.1.0+nightly.202611290322.g44a3aad-aarch64-apple-darwin.tar.gz"
+  sha256 "4d4f051c4eedda94254ffd1ce111b8779ecc6f90d977e5bb89f8de5cd4393cae"
 
   depends_on :macos
   depends_on arch: :arm64
