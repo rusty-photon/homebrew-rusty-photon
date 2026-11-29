@@ -2,10 +2,10 @@
 class RustyPhotonFilemonitorNightly < Formula
   desc "File monitoring service for Rusty Photon"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202611290605.g534d682"
+  version "0.1.0+nightly.202611291405.g0798506"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-filemonitor-0.1.0+nightly.202611290605.g534d682-aarch64-apple-darwin.tar.gz"
-  sha256 "e43e1b1dc3ec4c0a95739cec051b9a078ebee6bf80a1ae4f397e3540702a97df"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-filemonitor-0.1.0+nightly.202611291405.g0798506-aarch64-apple-darwin.tar.gz"
+  sha256 "2939c9671c2f25cf7661cba8618c6a2c5758e57294db4c978539e1f3242d97e4"
 
   depends_on :macos
   depends_on arch: :arm64
