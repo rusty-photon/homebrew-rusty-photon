@@ -2,10 +2,10 @@
 class RustyPhotonPolarAlignNightly < Formula
   desc "Plate-solving polar alignment orchestrator for equatorial mounts"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202611290322.g44a3aad"
+  version "0.1.0+nightly.202611290605.g534d682"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-polar-align-0.1.0+nightly.202611290322.g44a3aad-aarch64-apple-darwin.tar.gz"
-  sha256 "6db4bf5cb51f1ed63c2fdb56165feab815794aadea08d79b056af7e7c25ec304"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-polar-align-0.1.0+nightly.202611290605.g534d682-aarch64-apple-darwin.tar.gz"
+  sha256 "627c279f990551dcb1a00c7d1001a29b1feaeeb801a50897a769e2b6e7c08f76"
 
   depends_on :macos
   depends_on arch: :arm64
