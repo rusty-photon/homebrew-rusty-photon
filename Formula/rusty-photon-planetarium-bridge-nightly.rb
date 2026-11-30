@@ -2,10 +2,10 @@
 class RustyPhotonPlanetariumBridgeNightly < Formula
   desc "Virtual ASCOM Alpaca Telescope: planetarium Align gestures become paused rusty-photon targets"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202611291405.g0798506"
+  version "0.1.0+nightly.202611301647.gc386afd"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-planetarium-bridge-0.1.0+nightly.202611291405.g0798506-aarch64-apple-darwin.tar.gz"
-  sha256 "0c847cb86d34ac716426df7d329a3e56b4277707b706073fef36d48bca4d9807"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-planetarium-bridge-0.1.0+nightly.202611301647.gc386afd-aarch64-apple-darwin.tar.gz"
+  sha256 "09c10a2f4693535525cd45db386d576e26e2d455a3a10714b3b10232bfa4cd04"
 
   depends_on :macos
   depends_on arch: :arm64
