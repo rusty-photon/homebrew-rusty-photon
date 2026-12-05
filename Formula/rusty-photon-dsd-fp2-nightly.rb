@@ -2,10 +2,10 @@
 class RustyPhotonDsdFp2Nightly < Formula
   desc "ASCOM Alpaca CoverCalibrator driver for the Deep Sky Dad Flat Panel 2 (FP2)"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612040550.ga158bf9"
+  version "0.1.0+nightly.202612051411.g192c960"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-dsd-fp2-0.1.0+nightly.202612040550.ga158bf9-aarch64-apple-darwin.tar.gz"
-  sha256 "6bf587d381184492d5c3102008153af976b63e5dc1587ae528bc7e2e64b85155"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-dsd-fp2-0.1.0+nightly.202612051411.g192c960-aarch64-apple-darwin.tar.gz"
+  sha256 "ab47ac370e087e1ba72935e2a180f60ff3f1d6539561bdbb9c9e5c5447d14154"
 
   depends_on :macos
   depends_on arch: :arm64
