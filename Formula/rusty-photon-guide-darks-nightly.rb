@@ -2,10 +2,10 @@
 class RustyPhotonGuideDarksNightly < Formula
   desc "Guide-camera dark library provider - builds the guider's master darks through rp, the cover closed"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612051411.g192c960"
+  version "0.1.0+nightly.202612060100.g7979ce9"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-guide-darks-0.1.0+nightly.202612051411.g192c960-aarch64-apple-darwin.tar.gz"
-  sha256 "027a106600271e5d0fd7d8473ddf039923233c1c6a864ba4dffd11aba65c3067"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-guide-darks-0.1.0+nightly.202612060100.g7979ce9-aarch64-apple-darwin.tar.gz"
+  sha256 "30ecdc59da193b1b5f3bd417fe86c384efe03cb2e70ce29ff66da6f69b35f58e"
 
   depends_on :macos
   depends_on arch: :arm64
