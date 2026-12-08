@@ -2,10 +2,10 @@
 class RustyPhotonCalibratorFlatsNightly < Formula
   desc "Flat-field tool provider - trains and takes flats per optical train through rp, remembering the timing in a redb store"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612061931.g9dcab9a"
+  version "0.1.0+nightly.202612081632.g085aabf"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-calibrator-flats-0.1.0+nightly.202612061931.g9dcab9a-aarch64-apple-darwin.tar.gz"
-  sha256 "336c59c275d1f6ee0ce95739cffed8ed478f99bbc5e7157f93e51066b004e4ca"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-calibrator-flats-0.1.0+nightly.202612081632.g085aabf-aarch64-apple-darwin.tar.gz"
+  sha256 "08e874156f699883493d0274d7c0f013f15c92e86b5910071de44fbadce2db51"
 
   depends_on :macos
   depends_on arch: :arm64
