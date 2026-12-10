@@ -2,10 +2,10 @@
 class RustyPhotonApMountNightly < Formula
   desc "ASCOM Alpaca driver for Astro-Physics GTO mounts (GTOCP4/5/6)"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612100137.g615ea3c"
+  version "0.1.0+nightly.202612102059.g4c50356"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-ap-mount-0.1.0+nightly.202612100137.g615ea3c-aarch64-apple-darwin.tar.gz"
-  sha256 "cd8cc820d060d8efa9c939090a17fb386b27cbd48eb00ddb9a8602599142a3ac"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-ap-mount-0.1.0+nightly.202612102059.g4c50356-aarch64-apple-darwin.tar.gz"
+  sha256 "5029cd52d13cc4460a1ebce5fc2e7cac8784ec2ec9509f9111d54c0082769871"
 
   depends_on :macos
   depends_on arch: :arm64

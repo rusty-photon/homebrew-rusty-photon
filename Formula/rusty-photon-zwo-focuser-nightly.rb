@@ -2,10 +2,10 @@
 class RustyPhotonZwoFocuserNightly < Formula
   desc "ASCOM Alpaca Focuser driver for the ZWO EAF"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612100137.g615ea3c"
+  version "0.1.0+nightly.202612102059.g4c50356"
   license all_of: [{ any_of: ["MIT", "Apache-2.0"] }, "MIT"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-zwo-focuser-0.1.0+nightly.202612100137.g615ea3c-aarch64-apple-darwin.tar.gz"
-  sha256 "97ef45f8de82e214e15dd715a1d85530baec546891de5d9f48aefa1be35064d4"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-zwo-focuser-0.1.0+nightly.202612102059.g4c50356-aarch64-apple-darwin.tar.gz"
+  sha256 "4a5d116a96834b1292c173779d55ee8f47421f592ab6d004da55726db60f160f"
 
   depends_on :macos
   depends_on arch: :arm64
