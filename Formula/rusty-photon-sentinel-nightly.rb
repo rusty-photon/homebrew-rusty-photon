@@ -2,10 +2,10 @@
 class RustyPhotonSentinelNightly < Formula
   desc "Observatory monitoring and notification service"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612081632.g085aabf"
+  version "0.1.0+nightly.202612100137.g615ea3c"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-sentinel-0.1.0+nightly.202612081632.g085aabf-aarch64-apple-darwin.tar.gz"
-  sha256 "3ab16870b4946d78f82e6923ad0f3d11334f578f9c66e453567cabc8730d9161"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-sentinel-0.1.0+nightly.202612100137.g615ea3c-aarch64-apple-darwin.tar.gz"
+  sha256 "ade65cf636f19fb53866a5b425743819a160971b3d589b87da5cd54670e02ad6"
 
   depends_on :macos
   depends_on arch: :arm64
