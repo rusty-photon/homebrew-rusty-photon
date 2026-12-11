@@ -2,12 +2,12 @@
 class RustyPhotonNightly < Formula
   desc "Rusty Photon astrophotography service family (every service)"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612102059.g4c50356"
+  version "0.1.0+nightly.202612112151.gb1af372"
   license any_of: ["MIT", "Apache-2.0"]
   # A formula must download something; the channel's checksum manifest is
   # the natural tiny asset for a meta-formula that only pulls dependencies.
   url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/SHA256SUMS.txt"
-  sha256 "288a5ddd450185efad708e10ece166c13a2ef3aef5813f9151aabc8a785e55ed"
+  sha256 "7728da0eb3b94bdb56c6350b9471fe72febb641e7c73df6a4f380922b53b0e6e"
 
   depends_on :macos
   depends_on arch: :arm64
