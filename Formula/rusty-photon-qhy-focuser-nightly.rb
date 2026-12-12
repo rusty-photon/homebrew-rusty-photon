@@ -2,10 +2,10 @@
 class RustyPhotonQhyFocuserNightly < Formula
   desc "ASCOM Alpaca driver for QHY Q-Focuser (EAF)"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612112151.gb1af372"
+  version "0.1.0+nightly.202612122036.g4f55bfb"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-qhy-focuser-0.1.0+nightly.202612112151.gb1af372-aarch64-apple-darwin.tar.gz"
-  sha256 "902eeb47a18a5bdee051b5c65b73d305a7625de581d628b53cf56f92f40dcb69"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-qhy-focuser-0.1.0+nightly.202612122036.g4f55bfb-aarch64-apple-darwin.tar.gz"
+  sha256 "05c0c2c195e36134afa54c36873e61fa754fb3a083cce34ac2da30cfdbd1872b"
 
   depends_on :macos
   depends_on arch: :arm64

@@ -2,10 +2,10 @@
 class RustyPhotonSkySurveyCameraNightly < Formula
   desc "ASCOM Alpaca Camera simulator backed by NASA SkyView"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612112151.gb1af372"
+  version "0.1.0+nightly.202612122036.g4f55bfb"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-sky-survey-camera-0.1.0+nightly.202612112151.gb1af372-aarch64-apple-darwin.tar.gz"
-  sha256 "1555a72062a74fd24ec23d61c40790b85d0fa9777bac8b398076c7fd85288e2e"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-sky-survey-camera-0.1.0+nightly.202612122036.g4f55bfb-aarch64-apple-darwin.tar.gz"
+  sha256 "ce48fbec4ab62cc234ec78e9104901e7d830cdef53603140aed3c5d16669ae02"
 
   depends_on :macos
   depends_on arch: :arm64
