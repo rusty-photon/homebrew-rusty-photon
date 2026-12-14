@@ -2,10 +2,10 @@
 class RustyPhotonPaFalconRotatorNightly < Formula
   desc "ASCOM Alpaca driver for Pegasus Astro Falcon Rotator (firmware >= 1.3)"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612140331.gb744453"
+  version "0.1.0+nightly.202612142219.gbf9a394"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-pa-falcon-rotator-0.1.0+nightly.202612140331.gb744453-aarch64-apple-darwin.tar.gz"
-  sha256 "0258e2c0dbaac48d9d669427b8d34cbd1f71f341a5cdb79e5212c7e6f5eaad9d"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-pa-falcon-rotator-0.1.0+nightly.202612142219.gbf9a394-aarch64-apple-darwin.tar.gz"
+  sha256 "c2366a318d8c2c1001c51b6a70e0f9b2086189933f6759d86dfbb196376d84b3"
 
   depends_on :macos
   depends_on arch: :arm64
