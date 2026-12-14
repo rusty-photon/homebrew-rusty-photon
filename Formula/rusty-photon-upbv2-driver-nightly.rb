@@ -2,10 +2,10 @@
 class RustyPhotonUpbv2DriverNightly < Formula
   desc "ASCOM Alpaca driver for Pegasus Astro Ultimate Powerbox v2"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612122036.g4f55bfb"
+  version "0.1.0+nightly.202612140331.gb744453"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-upbv2-driver-0.1.0+nightly.202612122036.g4f55bfb-aarch64-apple-darwin.tar.gz"
-  sha256 "f5b6d58028bf3ce990a00e238b8aa4f67a56a0ba341c8618acd25407fffacdd9"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-upbv2-driver-0.1.0+nightly.202612140331.gb744453-aarch64-apple-darwin.tar.gz"
+  sha256 "6eda4d81cfbeba0f4eabf5fcfd1db0c42d34ebf1a1d1ff7ff41a801fcb8f56c7"
 
   depends_on :macos
   depends_on arch: :arm64
