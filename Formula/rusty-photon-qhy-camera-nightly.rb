@@ -2,10 +2,10 @@
 class RustyPhotonQhyCameraNightly < Formula
   desc "ASCOM Alpaca Camera (+ FilterWheel) driver for QHYCCD hardware"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612142219.gbf9a394"
+  version "0.1.0+nightly.202612160101.g65f7593"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-qhy-camera-0.1.0+nightly.202612142219.gbf9a394-aarch64-apple-darwin.tar.gz"
-  sha256 "4ef2fd61ec60034c023779bcf72f004975f0c7ae93b60786338e029d355e645a"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-qhy-camera-0.1.0+nightly.202612160101.g65f7593-aarch64-apple-darwin.tar.gz"
+  sha256 "91dc380417fb2296dc59e863efad380c2e58719f14649ea00f814dd8464f0f65"
 
   depends_on :macos
   depends_on arch: :arm64
