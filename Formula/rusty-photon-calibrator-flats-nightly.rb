@@ -2,10 +2,10 @@
 class RustyPhotonCalibratorFlatsNightly < Formula
   desc "Flat-field tool provider - trains and takes flats per optical train through rp, remembering the timing in a redb store"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612171135.gf678e7a"
+  version "0.1.0+nightly.202612181109.g70f681d"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-calibrator-flats-0.1.0+nightly.202612171135.gf678e7a-aarch64-apple-darwin.tar.gz"
-  sha256 "91059fcf9946471d250efd9d4487822f68393145d0176177da9faea0f1223192"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-calibrator-flats-0.1.0+nightly.202612181109.g70f681d-aarch64-apple-darwin.tar.gz"
+  sha256 "301be391bf2d4577c610b5d39df406196334d24be8d6a6d7c4b6be86243fe839"
 
   depends_on :macos
   depends_on arch: :arm64
@@ -15,6 +15,7 @@ class RustyPhotonCalibratorFlatsNightly < Formula
 
   def install
     bin.install "rusty-photon-calibrator-flats"
+    doc.install "THIRD-PARTY-NOTICES.txt"
   end
 
   service do

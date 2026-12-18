@@ -2,10 +2,10 @@
 class RustyPhotonSessionRunnerNightly < Formula
   desc "Generic imaging-workflow orchestrator: executes declarative JSON workflow documents against rp's tool catalog"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612171135.gf678e7a"
+  version "0.1.0+nightly.202612181109.g70f681d"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-session-runner-0.1.0+nightly.202612171135.gf678e7a-aarch64-apple-darwin.tar.gz"
-  sha256 "88c3094e96425c2a0873890de364dfe5edb85490d81d0693d8a82764b9b18914"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-session-runner-0.1.0+nightly.202612181109.g70f681d-aarch64-apple-darwin.tar.gz"
+  sha256 "159a1b2936db4e65e4e854050aad27d48883740307e7fc74b236a72fd2d059c3"
 
   depends_on :macos
   depends_on arch: :arm64
@@ -16,6 +16,7 @@ class RustyPhotonSessionRunnerNightly < Formula
   def install
     bin.install "rusty-photon-session-runner"
     (share/"rusty-photon/session-runner").install "workflows"
+    doc.install "THIRD-PARTY-NOTICES.txt"
   end
 
   service do

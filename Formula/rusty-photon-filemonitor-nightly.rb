@@ -2,10 +2,10 @@
 class RustyPhotonFilemonitorNightly < Formula
   desc "File monitoring service for Rusty Photon"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612171135.gf678e7a"
+  version "0.1.0+nightly.202612181109.g70f681d"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-filemonitor-0.1.0+nightly.202612171135.gf678e7a-aarch64-apple-darwin.tar.gz"
-  sha256 "1ebf30d7994d870ed565f397ec20d6eeb3f043294318c0f7cb099f7d5ed22445"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-filemonitor-0.1.0+nightly.202612181109.g70f681d-aarch64-apple-darwin.tar.gz"
+  sha256 "2dc397fcecb2efa72f4d68322728e7088197b78412797d62f32ba723adde0182"
 
   depends_on :macos
   depends_on arch: :arm64
@@ -15,6 +15,7 @@ class RustyPhotonFilemonitorNightly < Formula
 
   def install
     bin.install "rusty-photon-filemonitor"
+    doc.install "THIRD-PARTY-NOTICES.txt"
   end
 
   service do

@@ -2,10 +2,10 @@
 class RustyPhotonPolarAlignNightly < Formula
   desc "Plate-solving polar alignment orchestrator for equatorial mounts"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612171135.gf678e7a"
+  version "0.1.0+nightly.202612181109.g70f681d"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-polar-align-0.1.0+nightly.202612171135.gf678e7a-aarch64-apple-darwin.tar.gz"
-  sha256 "cf719e64f41303685e505d5993ea1128a3c2f885f03f289d1faec9e67ab85c80"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-polar-align-0.1.0+nightly.202612181109.g70f681d-aarch64-apple-darwin.tar.gz"
+  sha256 "98d23ccb2510906c4765311aad05a21f59fc717900e874432d36e8fc3cc84a89"
 
   depends_on :macos
   depends_on arch: :arm64
@@ -15,6 +15,7 @@ class RustyPhotonPolarAlignNightly < Formula
 
   def install
     bin.install "rusty-photon-polar-align"
+    doc.install "THIRD-PARTY-NOTICES.txt"
   end
 
   service do

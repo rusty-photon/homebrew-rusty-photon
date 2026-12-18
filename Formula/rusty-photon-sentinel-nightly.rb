@@ -2,10 +2,10 @@
 class RustyPhotonSentinelNightly < Formula
   desc "Observatory monitoring and notification service"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612171135.gf678e7a"
+  version "0.1.0+nightly.202612181109.g70f681d"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-sentinel-0.1.0+nightly.202612171135.gf678e7a-aarch64-apple-darwin.tar.gz"
-  sha256 "ce9fe858464735dc12127ab1d911d0a29e71c5b821c75daadaac8297a59576c1"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-sentinel-0.1.0+nightly.202612181109.g70f681d-aarch64-apple-darwin.tar.gz"
+  sha256 "d2308c7b9c826f793b3fbc6fee0b046a9dc9bc0b4e4ed234559e2b460145765d"
 
   depends_on :macos
   depends_on arch: :arm64
@@ -43,6 +43,7 @@ class RustyPhotonSentinelNightly < Formula
       </dict>
       </plist>
     EOS
+    doc.install "THIRD-PARTY-NOTICES.txt"
   end
 
   service do
