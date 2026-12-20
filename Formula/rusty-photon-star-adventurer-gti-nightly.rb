@@ -2,10 +2,10 @@
 class RustyPhotonStarAdventurerGtiNightly < Formula
   desc "ASCOM Alpaca driver for Sky-Watcher Star Adventurer GTi GEM"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612181109.g70f681d"
+  version "0.1.0+nightly.202612201043.g144e62a"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-star-adventurer-gti-0.1.0+nightly.202612181109.g70f681d-aarch64-apple-darwin.tar.gz"
-  sha256 "3b6c4c9abd38d95880870c77868b7dbcb74746e0c7b732f1fa9ade422d0720d3"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-star-adventurer-gti-0.1.0+nightly.202612201043.g144e62a-aarch64-apple-darwin.tar.gz"
+  sha256 "1ee2977c07140c61eb6624836d7a12cbe2999f2150fec628fb0cf03dbbd4a63e"
 
   depends_on :macos
   depends_on arch: :arm64
