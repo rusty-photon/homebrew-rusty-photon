@@ -2,10 +2,10 @@
 class RustyPhotonRpNightly < Formula
   desc "Rusty Photon main application - equipment gateway, event bus, and safety enforcer"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612210048.g481c8e2"
+  version "0.1.0+nightly.202612211251.ge832956"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-rp-0.1.0+nightly.202612210048.g481c8e2-aarch64-apple-darwin.tar.gz"
-  sha256 "a72fe12f7179598988297d9f5f7dafd634d9728999d3c8dfd33d703186ef3ce3"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-rp-0.1.0+nightly.202612211251.ge832956-aarch64-apple-darwin.tar.gz"
+  sha256 "d658c2d8ea718fd54fbb778fa7d8d270062d66cb9486e9703cff9a71722625f3"
 
   depends_on :macos
   depends_on arch: :arm64
