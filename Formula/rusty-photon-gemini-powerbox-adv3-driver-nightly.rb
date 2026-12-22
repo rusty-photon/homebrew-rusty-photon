@@ -2,10 +2,10 @@
 class RustyPhotonGeminiPowerboxAdv3DriverNightly < Formula
   desc "ASCOM Alpaca driver for Gemini Astro Power & Data Hubs Advanced 3"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612220009.g736d26a"
+  version "0.1.0+nightly.202612221234.g8458e86"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-gemini-powerbox-adv3-driver-0.1.0+nightly.202612220009.g736d26a-aarch64-apple-darwin.tar.gz"
-  sha256 "9f412ffc4329d71ea2c40f46f572d0cbfdbf98d3913ec4b8fd3e3751d10e380c"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-gemini-powerbox-adv3-driver-0.1.0+nightly.202612221234.g8458e86-aarch64-apple-darwin.tar.gz"
+  sha256 "daf72bed6f4258274398e70d21d43fbf32e0752fabade20913eeb120157f57f7"
 
   depends_on :macos
   depends_on arch: :arm64
