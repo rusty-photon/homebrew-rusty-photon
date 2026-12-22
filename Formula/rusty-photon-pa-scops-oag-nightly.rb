@@ -2,10 +2,10 @@
 class RustyPhotonPaScopsOagNightly < Formula
   desc "ASCOM Alpaca driver for the Pegasus Astro Scops OAG focuser"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612221234.g8458e86"
+  version "0.1.0+nightly.202612221726.g8ddc480"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-pa-scops-oag-0.1.0+nightly.202612221234.g8458e86-aarch64-apple-darwin.tar.gz"
-  sha256 "4f4f5cf89dba544af0d2e8ede3c1d003b95ef2d4c10dfa240fdbc1e432a332fc"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-pa-scops-oag-0.1.0+nightly.202612221726.g8ddc480-aarch64-apple-darwin.tar.gz"
+  sha256 "51509b30f317fbb2d47cb5adc8e7f099c916aa8d44eb5ba6e1cbc9a058fdacfe"
 
   depends_on :macos
   depends_on arch: :arm64
