@@ -2,10 +2,10 @@
 class RustyPhotonPpbaDriverNightly < Formula
   desc "ASCOM Alpaca driver for Pegasus Astro Pocket Powerbox Advance Gen2"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612211251.ge832956"
+  version "0.1.0+nightly.202612220009.g736d26a"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-ppba-driver-0.1.0+nightly.202612211251.ge832956-aarch64-apple-darwin.tar.gz"
-  sha256 "5511f7310cc064713dd76755d3d59e65aa880d94733e11b1b735632d38e42675"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-ppba-driver-0.1.0+nightly.202612220009.g736d26a-aarch64-apple-darwin.tar.gz"
+  sha256 "cb4e1d1008e382c81052661decc1d78805ccb39eb40be81cf961faf24597f856"
 
   depends_on :macos
   depends_on arch: :arm64

@@ -2,10 +2,10 @@
 class RustyPhotonPierCamNightly < Formula
   desc "Night time-lapse of the camera at the pier: a frame every interval with its mean held at a fifth of full scale, and an MP4 of each night"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612211251.ge832956"
+  version "0.1.0+nightly.202612220009.g736d26a"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-pier-cam-0.1.0+nightly.202612211251.ge832956-aarch64-apple-darwin.tar.gz"
-  sha256 "150b530f548f1571b8e4472cb6a0a779bff305e45bf2cb38246a3d0893bb6f78"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-pier-cam-0.1.0+nightly.202612220009.g736d26a-aarch64-apple-darwin.tar.gz"
+  sha256 "662ebae645d13ed55971664bf066c086903cdcb2073b9cceb1786a1e85cacf12"
 
   depends_on :macos
   depends_on arch: :arm64
