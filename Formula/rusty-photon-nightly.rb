@@ -2,12 +2,12 @@
 class RustyPhotonNightly < Formula
   desc "Rusty Photon astrophotography service family (every service)"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612231209.g6324cf9"
+  version "0.1.0+nightly.202612261135.g1ba5d45"
   license any_of: ["MIT", "Apache-2.0"]
   # A formula must download something; the channel's checksum manifest is
   # the natural tiny asset for a meta-formula that only pulls dependencies.
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/SHA256SUMS.txt"
-  sha256 "9bf8804d06f2a3e9a29b0781091736096c7d52a39ff30d5363ca3781d70d8de9"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/SHA256SUMS-macos.txt"
+  sha256 "69e8ab4546d82a1a940f7f0694809ae0b531fac527f579be8ace7882960244ae"
 
   depends_on :macos
   depends_on arch: :arm64
@@ -42,10 +42,10 @@ class RustyPhotonNightly < Formula
     because: "both channels install the same service family"
 
   def install
-    prefix.install "SHA256SUMS.txt"
+    prefix.install "SHA256SUMS-macos.txt"
   end
 
   test do
-    assert_path_exists prefix/"SHA256SUMS.txt"
+    assert_path_exists prefix/"SHA256SUMS-macos.txt"
   end
 end
