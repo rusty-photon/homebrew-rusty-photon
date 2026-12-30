@@ -2,18 +2,19 @@
 class RustyPhotonNightly < Formula
   desc "Rusty Photon astrophotography service family (every service)"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612281916.g9350831"
+  version "0.1.0+nightly.202612302017.g36586eb"
   license any_of: ["MIT", "Apache-2.0"]
   # A formula must download something; the channel's checksum manifest is
   # the natural tiny asset for a meta-formula that only pulls dependencies.
   url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/SHA256SUMS-macos.txt"
-  sha256 "4d4c7af5de9dc352ae7c10e45dd685eae724afe837f04d858739858958df9348"
+  sha256 "c6207042d26167c957a4c6c1499d5ffc4de24661c8fb5522df77f1b10864901a"
 
   depends_on :macos
   depends_on arch: :arm64
   depends_on "rusty-photon-ap-mount-nightly"
   depends_on "rusty-photon-calibrator-flats-nightly"
   depends_on "rusty-photon-dsd-fp2-nightly"
+  depends_on "rusty-photon-exposure-model-nightly"
   depends_on "rusty-photon-filemonitor-nightly"
   depends_on "rusty-photon-focus-model-nightly"
   depends_on "rusty-photon-gemini-powerbox-adv3-driver-nightly"

@@ -2,10 +2,10 @@
 class RustyPhotonPlateSolverNightly < Formula
   desc "rp-managed plate solver service: HTTP wrapper around the ASTAP CLI"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612281916.g9350831"
+  version "0.1.0+nightly.202612302017.g36586eb"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-plate-solver-0.1.0+nightly.202612281916.g9350831-aarch64-apple-darwin.tar.gz"
-  sha256 "e63998d621497058de5c4537eced49690ebdfacea2f3f1d170b325e0bdbedca5"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-plate-solver-0.1.0+nightly.202612302017.g36586eb-aarch64-apple-darwin.tar.gz"
+  sha256 "5df5d9caa9ff2777cffecdf5096ef5027cf9c4a559df46681cd5e5e2aef505c9"
 
   depends_on :macos
   depends_on arch: :arm64
