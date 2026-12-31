@@ -2,10 +2,10 @@
 class RustyPhotonExposureModelNightly < Formula
   desc "What a frame collects - measures each camera mode's bias, conversion gain, read noise and usable well through rp, fits the sky's brightness and the targets' highlights to the frames rp has recorded, publishes them to it, and recommends a target's goals"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612302017.g36586eb"
+  version "0.1.0+nightly.202612311258.ga36ed02"
   license any_of: ["MIT", "Apache-2.0"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-exposure-model-0.1.0+nightly.202612302017.g36586eb-aarch64-apple-darwin.tar.gz"
-  sha256 "8a1e3f538caf695770dab1af50c13f1594b836258cc8da7dc9b3bb6644843ca3"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-exposure-model-0.1.0+nightly.202612311258.ga36ed02-aarch64-apple-darwin.tar.gz"
+  sha256 "ca6f9556017427f854476d950e2bbc0deb5a7ff88f55dd62e6eb51a1ba4fe649"
 
   depends_on :macos
   depends_on arch: :arm64
