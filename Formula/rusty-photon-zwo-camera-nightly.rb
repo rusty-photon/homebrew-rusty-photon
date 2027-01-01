@@ -2,10 +2,10 @@
 class RustyPhotonZwoCameraNightly < Formula
   desc "ASCOM Alpaca Camera driver for ZWO ASI hardware"
   homepage "https://github.com/rusty-photon/rusty-photon"
-  version "0.1.0+nightly.202612311258.ga36ed02"
+  version "0.1.0+nightly.202701011331.g2c326c5"
   license all_of: [{ any_of: ["MIT", "Apache-2.0"] }, "MIT"]
-  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-zwo-camera-0.1.0+nightly.202612311258.ga36ed02-aarch64-apple-darwin.tar.gz"
-  sha256 "f516ba02acbbc43118f0c6093d0c0b4e0c7931f813ad432b928cb3094ad2b4d2"
+  url "https://github.com/rusty-photon/rusty-photon/releases/download/nightly/rusty-photon-zwo-camera-0.1.0+nightly.202701011331.g2c326c5-aarch64-apple-darwin.tar.gz"
+  sha256 "67e2b3c222027f458b4b76cdcaf7430a09e6e6e6ff4b2a7457c4496ade583105"
 
   depends_on :macos
   depends_on arch: :arm64
